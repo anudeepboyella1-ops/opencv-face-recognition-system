@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+models/*.yml
+models/*.yaml
+models/labels.txt
+detected_faces.jpg
+recognized.jpg
+*.log
